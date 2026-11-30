@@ -59,8 +59,13 @@ I'm a software engineering student passionate about backend development, problem
 
 ## 📊 GitHub Statistics
 
+<div align="center">
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GONNE-2004&show_icons=true&theme=github_dark)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GONNE-2004&layout=compact&theme=github_dark)
+
+</div>
 
 
 ## 📫 Connect With Me
