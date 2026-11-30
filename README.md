@@ -56,9 +56,6 @@ I'm a software engineering student passionate about backend development, problem
 - Explore memory management and garbage collection.
 - Build a Garbage Collector.
 
-## 📂 Featured Projects
-
-*More projects coming as I continue learning and building.*
 
 ## 📊 GitHub Statistics
 
