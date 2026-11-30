@@ -8,7 +8,7 @@ I'm a software engineering student passionate about backend development, problem
 
 - 💻 Interested in backend and full-stack development.
 - 🐍 Building my programming foundation with Python.
-- 📚 Currently pursuing the Python path on [Boot.dev](https://www.boot.dev/), with TypeScript as a future learning goal.
+- 📚 Currently pursuing the Python path on [Boot.dev](https://www.boot.dev/u/possibleseries07), with TypeScript as a future learning goal.
 - 🌱 Currently learning JavaScript.
 - 🐧 Comfortable working in Linux environments.
 - 🤝 Interested in collaborating on meaningful software projects.
